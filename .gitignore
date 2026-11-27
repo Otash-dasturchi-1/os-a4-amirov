@@ -1,0 +1,4 @@
+fd_analyzer
+*.o
+*.txt
+*.log
